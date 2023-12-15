@@ -1,1 +1,1 @@
-Components
+Most current components is used for styling. The code should be self explanatory. 
