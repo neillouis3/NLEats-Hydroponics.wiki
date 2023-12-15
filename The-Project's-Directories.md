@@ -1,4 +1,4 @@
-### App 
+## App 
 This directory is where all the pages and routing happen.
 The directory has subfolders that group certain sections of the application.
 - (entry)
@@ -7,12 +7,12 @@ The directory has subfolders that group certain sections of the application.
 > This page group is for the main application (profile, shelf and dashboard)
 
 
-### Assets
+## Assets
 This directory is where the fonts and images used in the application is stored.
 
 
-### Components
+## Components
 This directory is where the application's screen components is stored. For example, custom login and register buttons.
 
-### Constants
+## Constants
 This directory is where the colors used in the application is stored as constants.
