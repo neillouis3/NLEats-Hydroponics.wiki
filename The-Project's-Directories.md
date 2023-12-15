@@ -1,5 +1,3 @@
-## Directory
-
 ### App 
 This directory is where all the pages and routing happen.
 The directory has subfolders that group certain sections of the application.
