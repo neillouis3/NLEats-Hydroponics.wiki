@@ -10,6 +10,7 @@ Mobile Application Design Reference: [Application Design](https://www.figma.com/
 
 
 Framework Documentation: [Expo](https://docs.expo.dev/)
+> Consider checking out [React Native](https://reactnative.dev/docs/getting-started)
 
 ***
 
